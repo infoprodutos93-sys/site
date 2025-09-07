@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sites Profissionais - Sua Presença Digital</title>
+    <style>
+        :root {
+            --primary: #4361ee;
+            --secondary: #3a0ca3;
+            --accent: #f72585;
+            --light: #f8f9fa;
+            --dark: #212529;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: var(--light);
+            color: var(--dark);
+            line-height: 1.6;
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 1rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+        }
+        
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+        
+        .nav-links li {
+            margin-left: 2rem;
+        }
+        
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .nav-links a:hover {
+            color: var(--accent);
+        }
+        
+        .hero {
+            padding: 8rem 0 4rem;
+            text-align: center;
+            background: linear-gradient(rgba(67, 97, 238, 0.05), rgba(58, 12, 163, 0.1));
+        }
+        
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            background: linear-gradient(45deg, var(--primary), var(--accent));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto 2rem;
+            color: #555;
+        }
+        
+        .btn {
+            display: inline-block;
+            background: var(--primary);
+            color: white;
+            padding: 0.8rem 2rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.3s;
+            border: 2px solid var(--primary);
+        }
+        
+        .btn:hover {
+            background: transparent;
+            color: var(--primary);
+        }
+        
+        .btn-accent {
+            background: var(--accent);
+            border-color: var(--accent);
+            margin-left: 1rem;
+        }
+        
+        .btn-accent:hover {
+            color: var(--accent);
+        }
+        
+        .services {
+            padding: 5rem 0;
+            background-color: white;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        
+        .section-title h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: var(--secondary);
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        
+        .service-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .service-content {
+            padding: 1.5rem;
+        }
+        
+        .service-content h3 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+        
+        .price {
+            color: var(--accent);
+            font-weight: bold;
+            font-size: 1.2rem;
+            margin: 1rem 0;
+        }
+        
+        .features {
+            padding: 5rem 0;
+            background: linear-gradient(rgba(67, 97, 238, 0.05), rgba(58, 12, 163, 0.1));
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+        
+        .feature {
+            text-align: center;
+            padding: 2rem;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        .feature i {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+        
+        .cta {
+            padding: 5rem 0;
+            text-align: center;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+        }
+        
+        .cta h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        footer {
+            background: var(--dark);
+            color: white;
+            padding: 3rem 0;
+            text-align: center;
+        }
+        
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+            
+            .btn {
+                display: block;
+                margin: 1rem auto;
+                width: 80%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">WebCriar</div>
+                <ul class="nav-links">
+                    <li><a href="#services">Serviços</a></li>
+                    <li><a href="#features">Vantagens</a></li>
+                    <li><a href="#contact">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Sites Profissionais que Impulsionam seu Negócio</h1>
+            <p>Desenvolvemos sites modernos, responsivos e otimizados para conversão usando as melhores ferramentas do mercado</p>
+            <a href="#contact" class="btn">Solicitar Orçamento</a>
+            <a href="#services" class="btn btn-accent">Ver Planos</a>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nossos Planos</h2>
+                <p>Escolha o ideal para o seu negócio</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-content">
+                        <h3>Site Básico</h3>
+                        <p>Perfeito para quem está começando</p>
+                        <ul>
+                            <li>Até 5 páginas</li>
+                            <li>Design responsivo</li>
+                            <li>Formulário de contato</li>
+                            <li>Otimização básica de SEO</li>
+                            <li>Entrega em 7 dias</li>
+                        </ul>
+                        <div class="price">R$ 997,00</div>
+                        <a href="#contact" class="btn">Contratar</a>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-content">
+                        <h3>Site Profissional</h3>
+                        <p>Ideal para negócios estabelecidos</p>
+                        <ul>
+                            <li>Até 10 páginas</li>
+                            <li>Design personalizado</li>
+                            <li>Integração com redes sociais</li>
+                            <li>SEO avançado</li>
+                            <li>Blog integrado</li>
+                            <li>Entrega em 14 dias</li>
+                        </ul>
+                        <div class="price">R$ 1.997,00</div>
+                        <a href="#contact" class="btn">Contratar</a>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-content">
+                        <h3>E-commerce</h3>
+                        <p>Loja virtual completa</p>
+                        <ul>
+                            <li>Catálogo de produtos</li>
+                            <li>Carrinho de compras</li>
+                            <li>Integração com pagamentos</li>
+                            <li>Painel administrativo</li>
+                            <li>Relatórios de vendas</li>
+                            <li>Entrega em 21 dias</li>
+                        </ul>
+                        <div class="price">R$ 2.997,00</div>
+                        <a href="#contact" class="btn">Contratar</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-title">
+                <h2>Por que nos escolher</h2>
+                <p>Vantagens de trabalhar conosco</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature">
+                    <i>🚀</i>
+                    <h3>Rápido e Eficiente</h3>
+                    <p>Entregamos seu site em tempo recorde sem perder qualidade</p>
+                </div>
+                <div class="feature">
+                    <i>💡</i>
+                    <h3>Tecnologia Moderna</h3>
+                    <p>Utilizamos as melhores ferramentas e frameworks do mercado</p>
+                </div>
+                <div class="feature">
+                    <i>📱</i>
+                    <h3>Responsivo</h3>
+                    <p>Seu site perfeito em qualquer dispositivo</p>
+                </div>
+                <div class="feature">
+                    <i>🔍</i>
+                    <h3>Otimizado para SEO</h3>
+                    <p>Seu site aparecerá nas primeiras posições do Google</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="cta">
+        <div class="container">
+            <h2>Pronto para ter um site incrível?</h2>
+            <p>Entre em contato agora mesmo para um orçamento sem compromisso</p>
+            <a href="#" class="btn">Fale Conosco</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 WebCriar - Todos os direitos reservados</p>
+        </div>
+    </footer>
+</body>
+</html>
